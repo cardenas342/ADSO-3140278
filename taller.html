@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller Práctico - Integración HTML y CSS</title>
+    <link rel="stylesheet" href="estilo.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">SENA Formación</div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#cursos">Cursos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-box">
+            <h1>Construye tu futuro profesional hoy</h1>
+            <p>Programas técnicos y tecnológicos con alta proyección laboral.</p>
+            <a href="#cursos">
+                <button>Explorar cursos</button>
+            </a>
+        </div>
+    </section>
+
+    <!-- CURSOS -->
+    <section class="cursos" id="cursos">
+        <h2>Nuestros Cursos</h2>
+
+        <div class="tarjetas">
+
+            <div class="card">
+                <img src="Gestion.jpg" alt="Curso Gestión Contable">
+                <h4>Gestión Contable</h4>
+                <p>Formación en procesos contables, análisis financiero y gestión empresarial.</p>
+                <button>Ver detalle</button>
+            </div>
+
+            <div class="card">
+                <img src="Analisis.jpg" alt="Curso Análisis y Desarrollo de Software">
+                <h4>Análisis y Desarrollo de Software</h4>
+                <p>Desarrollo de aplicaciones, bases de datos y soluciones tecnológicas modernas.</p>
+                <button>Ver detalle</button>
+            </div>
+
+            <div class="card">
+                <img src="Talento.jpg" alt="Curso Talento Humano">
+                <h4>Talento Humano</h4>
+                <p>Gestión del talento, procesos organizacionales y liderazgo empresarial.</p>
+                <button>Ver detalle</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section class="contacto" id="contacto">
+        <h2>Contáctanos</h2>
+
+        <form>
+            <div class="fila">
+                <input type="text" placeholder="Nombre completo..." required>
+                <input type="email" placeholder="Correo electrónico..." required>
+            </div>
+
+            <input type="text" placeholder="Asunto..." required>
+            <textarea placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>SENA S.A.S. © 2026</p>
+        <div class="links">
+            <a href="#">Política de privacidad</a>
+            <a href="#">Términos de uso</a>
+            <a href="#">Redes sociales</a>
+        </div>
+    </footer>
+
+</div>
+
+</body>
+</html>
